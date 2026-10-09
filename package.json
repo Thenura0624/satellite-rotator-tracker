@@ -1,0 +1,30 @@
+{
+  "name": "satellite-rotator-tracker",
+  "version": "1.0.0",
+  "description": "Desktop satellite tracker for ESP32 antenna rotator",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "electron": "^38.1.0",
+    "satellite.js": "^7.1.0"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.zentecSystems.SATROT",
+    "productName": "SATROT",
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "appicon.ico"
+    }
+  }
+}
